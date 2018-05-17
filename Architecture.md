@@ -1,5 +1,5 @@
 The following flow diagram best describes the code structure of the current Buzzbang project.
-![Diagram](https://drive.google.com/file/d/1bFRgHnitRUEOFvKTIHbOu70lCmYsPUsl/view)
+[Diagram](https://drive.google.com/file/d/1bFRgHnitRUEOFvKTIHbOu70lCmYsPUsl/view)
 
 **Step 1: Crawling the webpages**
 The current crawler enlists the links specified as input or crawls down the sitemap and saves the individual links in an Sqlite database. 
