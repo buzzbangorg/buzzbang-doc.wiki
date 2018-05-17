@@ -1,4 +1,4 @@
-![](http://www.buzzbang.science/static/images/logo.png)
+![Buzzbang logo](http://www.buzzbang.science/static/images/logo.png)
 # About 
 Buzzbang is a project to enable applications to find and use Bioschemas markup, and to provide a Google-like search frontend. It is at an early alpha stage but has already been used in some prototype applications.
 
