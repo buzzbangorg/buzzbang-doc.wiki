@@ -1,12 +1,24 @@
-The following flow diagram best describes the code structure of the current Buzzbang project.
+# Crawling
+
+Crawling is pipelined in discrete stages.
+
+[[https://github.com/buzzbangorg/buzzbang-doc/blob/master/static/buzzbang-arch-crawl-pipeline.png]]
+
+**Step 1: Crawl**
+The crawler gather candidate URLs to crawl from the initial starting point URLs.  Currently URL's are picked up from the page directly or by following a sitemap.xml.  The URLs are saved to a database.
+
+**Step 2: Extract**
+The URLs are visited to extract the JSON-LD and store this in the database.
+
+**Step 3: Index**
+The JSON-LD is indexed to a Solr instance.
+
+Another crawl architectural diagram showing a bit more detail.
 
 [[https://github.com/buzzbangorg/buzzbang-doc/blob/master/static/buzzbang-arch-1.png]]
 
-**Step 1: Crawling the webpages**
-The current crawler enlists the links specified as input or crawls down the sitemap and saves the individual links in an Sqlite database. 
+# Frontend
 
-**Step 2: Extracting the JSON-LD content from webpages**
-The links are then visited one by one and the JSON-LD data is saved again in a different table of the same database. Provision to dump the data in compressed JSON-LD form has also been provided. 
+A very simple diagram of the frontend
 
-**Step 3: Extracting the JSON-LD content from webpages**
-The extracted data from the database is indexed in a Solr core. To ensure that each entry in the core is unique, each data point is indexed with a 256-bit key generated from the JSON-LD string using SHA hashing function.
+[[https://github.com/buzzbangorg/buzzbang-doc/blob/master/static/buzzbang-arch-frontend.png]]
