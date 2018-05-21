@@ -11,6 +11,7 @@ Buzzbang consists of 2 components:
 * I (justincc) recently made a [presentation on Buzzbang](https://docs.google.com/presentation/d/17O8ICYNfZJwxeWj6zUdlo-zFjkrFvSb2QL5Z6nPHYcA/edit?usp=sharing) at the [Bioschemas Samples hackathon](http://bioschemas.org/meetings/2018-05_SamplesHackathon/).
 * At the same event, Luca Cherubin from the EBI demonstrated how components of Buzzbang had been used as part of a Bioschemas-enabled process to connect entries in the [MarRef Marine Microbial Reference Genome Database](https://mmp.sfb.uit.no/databases/marref/#/) with the [EBI Biosamples database](https://www.ebi.ac.uk/biosamples).
 * I also [wrote a blogpost](http://justincc.org/a-buzzbang-tinged-report-on-the-ebi-bioschemas-samples-hackathon/) about this meeting.
+* [More Bioschemas events](http://bioschemas.org/meetings/) are coming up where Buzzbang components will be further demonstrated and hacked upon.
 
 # State of play
 
