@@ -45,6 +45,8 @@ Collaboration is welcome on any of these items.
 
 * It currently only crawls DataCatalog and PhysicalEntity (soon to be renamed to BioChemEntity) JSON-LD found at pre-registered URLs, which are either webpages or crawlable `sitemap.xml`. 
 
+* And more! (just not listed yet :)
+
 # Life sciences websites with Bioschemas markup
 Some sites have initial markup, chiefly those listed in https://github.com/justinccdev/bsbang-crawler/blob/dev/conf/default-targets.txt.  However, this is very limited in scope.  The most promising set of sites for initial markup are samples databases.  As shown on the [Bioschemas front page](http://bioschemas.org), there is an event on 15-16 March 2018 to introduce the Bioschemas Sample schema to [Biobanks](https://en.wikipedia.org/wiki/Biobank), for their feedback and to help them implement markup on their sites if they choose to do so.  This may result in a large amount of useful real-world markup that Buzzbang can crawl.
 
