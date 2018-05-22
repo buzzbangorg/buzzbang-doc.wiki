@@ -2,7 +2,7 @@
 # About 
 Buzzbang is a project to enable applications to find and use Bioschemas markup, and to provide a Google-like search frontend. It is at an early alpha stage but has already been used in some prototype applications.
 
-Buzzbang consists of 2 components:
+Buzzbang currently consists of 2 components:
 1. A [crawler pipeline](https://github.com/justinccdev/bsbang-crawler) with stages that collect Bioschemas data from websites and indexes it into a Solr instance.
 2. A [search frontend](https://github.com/justinccdev/bsbang-frontend) by which a human can search the index.  Anybody can deploy this and there is a live demo at http://buzzbang.science
 
