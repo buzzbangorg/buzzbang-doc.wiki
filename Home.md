@@ -36,8 +36,8 @@ There is a companion [bsbang-frontend](https://github.com/justinccdev/bsbang-fro
 * [[Transition to an established crawler package]] - Notes on transition from the current custom crawling code to using an existing crawling package such as Scrapy.  Ankit is working on this.
 * Store gathered Bioschemas metadata in a common data model, possibly MongoDB, so that many different applications (search engines, data synchronization tools) can use it with a common API.  Ricardo is looking into this.
 * Make the crawled metadata available for direct download, or if possible publish to a project such as [Common Crawl](http://commoncrawl.org/), so that applications and other data resources can consume it without needing to operate their own crawling framework.
-* Improve the indexing of metadata.
-* Improve the presentation and linking of results in the search frontend.
+* Improve the indexing of metadata (Justin/Ankit are looking into this).
+* Improve the presentation and linking of results in the search frontend (Justin/Ankit are looking into this).
 
 Collaboration is welcome on any of these items.
 
