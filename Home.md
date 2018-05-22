@@ -32,7 +32,7 @@ There is a companion [bsbang-frontend](https://github.com/justinccdev/bsbang-fro
 * [[Architecture]]
 
 # Roadmap
-* Transition to making Buzzbang an umbrella project for multiple crawlers and other components that make use of gathered Bioschemas information.  These will be organized around a core common data model.  This will mean renaming various components and changing the focus of this wiki page to talk about more components than the existing single Buzzbang crawler and frontend.
+* Transition to making Buzzbang an umbrella project for multiple crawlers and other components that make use of gathered Bioschemas information.  These will likely be organized around a core common data model.  This will mean renaming various components and changing the focus of this wiki page to talk about more components than the existing single Buzzbang crawler and frontend.
 * [[Transition to an established crawler package]] - Notes on transition from the current custom crawling code to using an existing crawling package such as Scrapy.
 * Store gathered Bioschemas metadata in a common data model, possibly MongoDB, so that many different applications (search engines, data synchronization tools) can use it with a common API.
 * Improve the indexing of metadata.
