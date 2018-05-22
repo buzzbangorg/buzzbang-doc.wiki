@@ -30,7 +30,15 @@ There is a companion [bsbang-frontend](https://github.com/justinccdev/bsbang-fro
 
 # Implementation
 * [[Architecture]]
+
+# Roadmap
+* Transition to making Buzzbang an umbrella project for multiple crawlers and other components that make use of gathered Bioschemas information.  These will be organized around a core common data model.
 * [[Transition to an established crawler package]] - Notes on transition from the current custom crawling code to using an existing crawling package such as Scrapy.
+* Store gathered Bioschemas metadata in a common data model, possibly MongoDB, so that many different applications (search engines, data synchronization tools) can use it with a common API.
+* Improve the indexing of metadata
+* Improve the presentation and linking of results in the search frontend.
+
+Collaboration is welcome on any of these items.
 
 # Limitations
 Buzzbang, certainly at this stage, will only crawl JSON-LD markup, no other page scraping will be performed - if it isn't in the markup then it won't be extracted.  This is a deliberate design choice to keep the crawler simpler and encourage markup in Bioschemas, which is the whole point of Bioschemas.
