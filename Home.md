@@ -32,9 +32,9 @@ There is a companion [bsbang-frontend](https://github.com/justinccdev/bsbang-fro
 * [[Architecture]]
 
 # Roadmap
-* Transition to making Buzzbang an umbrella project for multiple crawlers and other components that make use of gathered Bioschemas information.  These will likely be organized around a core common data model.  This will mean renaming various components and changing the focus of this wiki page to talk about more components than the existing single Buzzbang crawler and frontend.
-* [[Transition to an established crawler package]] - Notes on transition from the current custom crawling code to using an existing crawling package such as Scrapy.
-* Store gathered Bioschemas metadata in a common data model, possibly MongoDB, so that many different applications (search engines, data synchronization tools) can use it with a common API.
+* Transition to making Buzzbang an umbrella project for multiple crawlers and other components that make use of gathered Bioschemas information.  These will likely be organized around a core common data model (Ricardo is looking into this).  This will mean renaming various components and changing the focus of this wiki page to talk about more components than the existing single Buzzbang crawler and frontend.
+* [[Transition to an established crawler package]] - Notes on transition from the current custom crawling code to using an existing crawling package such as Scrapy.  Ankit is working on this.
+* Store gathered Bioschemas metadata in a common data model, possibly MongoDB, so that many different applications (search engines, data synchronization tools) can use it with a common API.  Ricardo is looking into this.
 * Make the crawled metadata available for direct download, or if possible publish to a project such as [Common Crawl](http://commoncrawl.org/), so that applications and other data resources can consume it without needing to operate their own crawling framework.
 * Improve the indexing of metadata.
 * Improve the presentation and linking of results in the search frontend.
