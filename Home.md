@@ -41,9 +41,9 @@ There is a companion [bsbang-frontend](https://github.com/justinccdev/bsbang-fro
 Collaboration is welcome on any of these items.
 
 # Limitations
-Buzzbang, certainly at this stage, will only crawl JSON-LD markup, no other page scraping will be performed - if it isn't in the markup then it won't be extracted.  This is a deliberate design choice to keep the crawler simpler and encourage markup in Bioschemas, which is the whole point of Bioschemas.
+* Buzzbang at this stage will only crawl JSON-LD markup.  This needs to be extended to also consume RDFa and Microdata markup formats as used by schema.org.
 
-It currently only crawls DataCatalog and PhysicalEntity (soon to be renamed to BioChemEntity) JSON-LD found at pre-registered URLs, which are either webpages or crawlable `sitemap.xml`. 
+* It currently only crawls DataCatalog and PhysicalEntity (soon to be renamed to BioChemEntity) JSON-LD found at pre-registered URLs, which are either webpages or crawlable `sitemap.xml`. 
 
 # Life sciences websites with Bioschemas markup
 Some sites have initial markup, chiefly those listed in https://github.com/justinccdev/bsbang-crawler/blob/dev/conf/default-targets.txt.  However, this is very limited in scope.  The most promising set of sites for initial markup are samples databases.  As shown on the [Bioschemas front page](http://bioschemas.org), there is an event on 15-16 March 2018 to introduce the Bioschemas Sample schema to [Biobanks](https://en.wikipedia.org/wiki/Biobank), for their feedback and to help them implement markup on their sites if they choose to do so.  This may result in a large amount of useful real-world markup that Buzzbang can crawl.
