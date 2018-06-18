@@ -29,7 +29,8 @@ As an alpha project, bsbang-crawler is itself subject to considerable change. Un
 There is a companion [bsbang-frontend](https://github.com/justinccdev/bsbang-frontend) companion project which is a very simple Google-like search engine on top of the extracted data.
 
 # Implementation
-* [[Architecture]]
+* [[Backend Architecture]]
+* [[Frontend Architecture]]
 
 # Roadmap
 * Transition to making Buzzbang an umbrella project for multiple crawlers and other components that make use of gathered Bioschemas information.  These will likely be organized around a core common data model (Ricardo is looking into this).  This will mean renaming various components and changing the focus of this wiki page to talk about more components than the existing single Buzzbang crawler and frontend.
