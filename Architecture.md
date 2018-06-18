@@ -2,6 +2,8 @@
 
 Crawling is pipelined in discrete stages.
 
+<img src="https://github.com/buzzbangorg/buzzbang-doc/blob/master/diagrams/buzzbang-prototype-crawler.svg?sanitize=true">
+
 [[https://github.com/buzzbangorg/buzzbang-doc/blob/master/static/buzzbang-arch-crawl-pipeline.png]]
 
 **Step 1: Crawl**
