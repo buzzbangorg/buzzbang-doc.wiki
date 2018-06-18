@@ -16,7 +16,7 @@ The markup is read from the crawl database and indexed in Solr.
 
 Another crawl architectural diagram showing a bit more detail.
 
-[[https://github.com/buzzbangorg/buzzbang-doc/blob/master/static/buzzbang-arch-1.png]]
+[[https://github.com/buzzbangorg/buzzbang-doc/blob/master/diagrams/buzzbang-arch-ankit.png]]
 
 ## NG crawler
 [[https://github.com/buzzbangorg/buzzbang-doc/blob/master/diagrams/buzzbang-ng-crawler.png]]
