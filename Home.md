@@ -1,10 +1,20 @@
 ![Buzzbang logo](http://www.buzzbang.science/static/images/logo.png)
 # About 
-Buzzbang is a project to enable applications to find and use Bioschemas markup, and to provide a Google-like search frontend. It is at an early alpha stage but has already been used in some prototype applications.
+Buzzbang is an umbrella organization for 
 
-Buzzbang currently consists of 2 projects:
-1. A [crawler pipeline](https://github.com/buzzbangorg/bsbang-crawler) with stages that collect Bioschemas data from websites and indexes it into a Solr instance.
-2. A [search frontend](https://github.com/buzzbangorg/bsbang-frontend) by which a human can search the index created by the crawler pipeline.  Anybody can deploy this and there is a live demo at http://buzzbang.science
+ * Software that enables applications to find and use Bioschemas markup.
+ * Frontends that search over the crawled markup.
+
+As such, it consists of multiple projects, some of which are found in [buzzbangorg](https://github.com/buzzbangorg) repositories (such as the original Buzzbang crawler and a Google like frontend), and others of which are located elsewhere, such as [bioschemas-gocrawlit](https://github.com/ricardoaat/bioschemas-gocrawlit).  We are working towards common components and formats, such as how crawlers commonly store markup in MongoDB.
+
+The rest of this document is mainly about the components currently in the [buzzbangorg](https://github.com/buzzbangorg) repository itself though these will change over time.
+
+Buzzbangorg itself currently contains 3 projects:
+1. The original [crawler pipeline](https://github.com/buzzbangorg/bsbang-crawler) with stages that collect Bioschemas data from websites and indexes it into a Solr instance.
+2. A [new Python crawler](https://github.com/buzzbangorg/bsbang-crawler-ng) that uses Scrapy and will store the crawl in a MongoDB instance as well as a Solr instance.
+3. A [search frontend](https://github.com/buzzbangorg/bsbang-frontend) by which a human can search the index created by the crawler pipeline.  Anybody can deploy this and there is a live demo at http://buzzbang.science
+
+These projects are at an alpha stage but have already been successfully used in some prototype Bioschemas-consuming applications.
 
 # Media
 
