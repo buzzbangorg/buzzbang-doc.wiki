@@ -2,7 +2,7 @@
 # About 
 Buzzbang is an umbrella organization for 
 
- * Software that enables applications to find and use Bioschemas markup.
+ * Software that allows applications to find and use Bioschemas markup.
  * Frontends that search over the crawled markup.
 
 As such, it consists of multiple projects, some of which are found in [buzzbangorg](https://github.com/buzzbangorg) repositories (such as the original Buzzbang crawler and a Google like frontend), and others of which are located elsewhere, such as [bioschemas-gocrawlit](https://github.com/ricardoaat/bioschemas-gocrawlit).  We are working towards common components and formats, such as how crawlers commonly store markup in MongoDB.
