@@ -21,7 +21,7 @@ The structure has yet to be decided.  One possibility (currently done by Buzzban
 
 where `datetime` in inserted by the crawler itself.
 
-The pros of taking this approach is that it keeps MongoDB querying simple (e.g. if we wanted to pull all structures for Datasets we can simply query without needing to know any Buzzbang specific structure, providing all the markup is normalized).  The cons is that we may overwrite information in the markup.  If we decide this is the best approach, we could use some marker for added metadata pairs (e.g. `"__datettime__": "2018-06-07T10:39:12.445037038+01:00") which is extremely unlikely to clash with any markup.  This is similar to the approach taken by the JSON-LD spec where anything starting with @ is regarded as a reserved word, though they have the advantage of being able to recommend this via their spec.
+The pros of taking this approach is that it keeps MongoDB querying simple (e.g. if we wanted to pull all structures for Datasets we can simply query without needing to know any Buzzbang specific structure, providing all the markup is normalized).  The cons is that we may overwrite information in the markup.  If we decide this is the best approach, we could use some marker for added metadata pairs (e.g. `"__datettime__": "2018-06-07T10:39:12.445037038+01:00"`) which is extremely unlikely to clash with any markup.  This is similar to the approach taken by the JSON-LD spec where anything starting with @ is regarded as a reserved word, though they have the advantage of being able to recommend this via their spec.
 
 Another approach, proposed by Ricardo, is to put the crawled markup into a schema field and have the crawler metadata outside it, like so
 
