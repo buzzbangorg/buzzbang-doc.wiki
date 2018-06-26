@@ -1,4 +1,4 @@
-# Backend Architecture
+# Buzzbang original and NG crawler architecture
 
 ## Prototype Crawler
 [[https://github.com/buzzbangorg/buzzbang-doc/blob/master/diagrams/buzzbang-prototype-crawler.png]]
