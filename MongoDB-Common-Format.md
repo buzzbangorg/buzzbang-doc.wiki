@@ -45,3 +45,6 @@ Another approach, proposed by Ricardo, is to put the crawled markup into a schem
 where `schema` contains the schema data and `url`, `datetime` are crawler added metadata.  This is probably the cleaner way to go and does not overly complicated MongoDB queries (you just need to know that the markup is within the schema field).
 
 However, we have yet to make a definitive decision.  We also still need to agree on the metadata fields and their format.
+
+# Normalization of crawled markup
+Will write this section soon - justincc
