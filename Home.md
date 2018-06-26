@@ -38,7 +38,7 @@ As an alpha project, bsbang-crawler is itself subject to considerable change. Un
 
 There is a companion [bsbang-frontend](https://github.com/justinccdev/bsbang-frontend) companion project which is a very simple Google-like search engine on top of the extracted data.
 
-# Implementation
+# Architecture
 * [[Backend Architecture]]
 * [[Frontend Architecture]]
 * [[MongoDB Common Data Store]]
