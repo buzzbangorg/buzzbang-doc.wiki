@@ -74,4 +74,4 @@ Some sites have initial markup, chiefly those listed in https://github.com/justi
 # References
 * [Schema.org: Evolution of Structured Data on the Web](https://queue.acm.org/detail.cfm?id=2857276) - A good introduction to schema.org, the parent project to Bioscheams.
 * [Bioschemas Introduction and Update](https://drive.google.com/file/d/0Bw_p-HKWUjHoYU5RN1U3SGxjTGc/view) - Rafael Jiminez's bioschemas presentation.  Worth reviewing (there is no paper available for bioschemas yet).
-* [Bioschemas website](https://bioschemas.org) - Worth reviewing to get a feel for what Bioschemas is.  The website is currently being updated.
+* [Bioschemas website](https://bioschemas.org) - Worth reviewing to get a feel for what Bioschemas is.
