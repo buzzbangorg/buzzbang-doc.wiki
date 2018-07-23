@@ -127,3 +127,19 @@ This describes how a graph of nodes can actually have many different tree struct
 
 Although Bioschemas only explicitly supports JSON-LD, there might be older formats used on certain sites that could be converted to JSON-LD.  We probably won't require parsers to support this, though they can if they choose.
 
+## To canonicalize or not, and where?
+
+Because JSON-LD can have many different structures for the same data, I believe canonicalization is necessary somewhere along the line.  This could take place a) as scraped markup is inserted into MongoDB b) by the tools that extract data from MongoDB.
+
+My (justincc) current position is that we should canonicalize before we insert the data into MongoDB.  This is because a) it will reduce the work for consumers, since each will not need to separately canonicalize and more importantly b) only having canonicalized data in MongoDB will allow us to efficiently query it.  For example, if we wanted to find all the data with type Samples, we could execute something like
+
+```
+db.samples.find({ 'schema.mainEntity.@type': 'Samples'})
+```
+
+if the data in MongoDB is not canonicalized then this is not possible.
+
+## How to canonicalize?
+I (justincc) suggest that we canonicalize everything to the compact form, as this is the one which takes the least amount of space and is the easiest to query.
+
+JSON-LD libraries are thin on the ground.  For Python, the most complete looks to be pyld (https://github.com/digitalbazaar/pyld).  It is sensitive to malformed data (e.g. will throw an exception if a @context is referenced that does not yet exist, like `"@context": "http://bioschemas.org`.  If we want to support such malformed data we may have to a) write our own canonicalization code (not at all recommended since we would then have to maintain it), b) hack pyld to accept some malformed JSON-LD (I (justincc) did look at this once but it did not seem easy.  I feel such hacks are unlikely to be accepted by the maintainers and so we would end up needing to maintain a forked pyld).  So I feel we simply do not want to support data that pyld cannot process (unless it is due to an obvious pyld bug that we can fix), though this might miss out some fairly high proportion of not well-formed markup since Bioschemas is still very much evolving.
