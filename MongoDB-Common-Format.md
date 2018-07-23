@@ -47,9 +47,10 @@ where `schema` contains the schema data and `url`, `datetime` are crawler added 
 However, we have yet to make a definitive decision.  We also still need to agree on the metadata fields and their format.
 
 # Canonicalization of crawled markup
+## JSON-LD
 There are many ways of representing the same thing in JSON-LD.  For instance all these forms of Person data are equivalent (taken from the [JSON-LD Playground](https://json-ld.org/playground/)).
 
-## Compact
+### Compact
 ```
 {
   "@context": "http://schema.org/",
@@ -61,7 +62,7 @@ There are many ways of representing the same thing in JSON-LD.  For instance all
 }
 ```
 
-## Expanded
+### Expanded
 
 Where:
 
@@ -98,7 +99,7 @@ Where:
 ]
 ```
 
-## Flattened
+### Flattened
 
 Where the data is placed explicitly in a @graph that one can make statements about (here just with an explicit ID)
 
@@ -118,7 +119,11 @@ Where the data is placed explicitly in a @graph that one can make statements abo
 }
 ```
 
-## Framed
+### Framed
 
 This describes how a graph of nodes can actually have many different tree structures (these are apparently often expected by JSON programmers).  See the [JSON-LD Framing Spec](https://json-ld.org/spec/latest/json-ld-framing/) for examples.
+
+## Other
+
+Although Bioschemas only explicitly supports JSON-LD, there might be older formats used on certain sites that could be converted to JSON-LD.  We probably won't require parsers to support this, though they can if they choose.
 
