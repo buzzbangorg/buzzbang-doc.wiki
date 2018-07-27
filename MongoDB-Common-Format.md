@@ -46,6 +46,10 @@ where `schema` contains the schema data and `url`, `datetime` are crawler added 
 
 However, we have yet to make a definitive decision.  We also still need to agree on the metadata fields and their format.
 
+## Metadata fields
+
+PROPOSED TO BE ADDED
+
 # Canonicalization of crawled markup
 ## JSON-LD
 There are many ways of representing the same thing in JSON-LD.  For instance all these forms of Person data are equivalent (taken from the [JSON-LD Playground](https://json-ld.org/playground/)).
