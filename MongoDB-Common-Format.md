@@ -48,7 +48,44 @@ However, we have yet to make a definitive decision.  We also still need to agree
 
 ## Metadata fields
 
-PROPOSAL TO BE ADDED
+This is an example of the proposed fields
+
+```
+{
+   "schema": {
+       "@context": "http://schema.org",
+       "@type": "Dataset",
+       "description": "BioSamples stores and supplies descriptions and metadata about biological samples used in research and development by academia and industry. Samples are either 'reference' samples (e.g. from 1000 Genomes, HipSci, FAANG) or have been used in an assay database such as the European Nucleotide Archive (ENA) or ArrayExpress.",
+       "includedInDataCatalog": {
+           "@id": "https://www.ebi.ac.uk/biosamples",
+           "@type": "DataCatalog"
+       },
+       "name": "Sample collection",
+       "page": "https://www.ebi.ac.uk/biosamples/samples/?start=19380"
+   },
+   "url": "http://wp-p1m-41.ebi.ac.uk:8081/biosamples/samples",
+   "datetime": "2018-06-07T10:39:12.445037038+01:00",
+   "schemaSourceType": "Microdata",
+   "IP-address": "xxx.xxx.xxx.xxx",
+   "contentType": "html",
+   "sourceLinkType": "sitemap.xml",
+   "crawler-id": "leCrawler"
+}
+```
+**schema** - _mandatory_, the crawled structure, probably canonicalized (see below)
+
+**url** - _mandatory_, the url from which this data came
+**datetime** - _mandatory_, ISO-8601
+
+**schemasSourceType** - _optional_, the original type of structure for the scraped data.  How could this be useful?
+
+**IP-address** - _optional_, the IP address of the host for this data.  How could this be useful?
+
+**contentType** - _optional_, the mime type of the originating page.  How could this be useful?
+
+**sourceLinkType** - _optional_, whether this data came from navigating a sitemap.xml or by single site link following.  How could this be useful?
+
+**crawler-id** - _mandatory_, the ID of the crawler that scraped this data
 
 # Canonicalization of crawled markup
 ## JSON-LD
