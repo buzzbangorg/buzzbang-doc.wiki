@@ -74,7 +74,7 @@ This is an example of the proposed fields
 ```
 **schema** - _mandatory_, the crawled structure, probably canonicalized (see below)
 
-**url** - _mandatory_, the url from which this data came
+**url** - _mandatory_, the url from which this data came (Ankit - in Buzzbang-ng you are removing the URL scheme.  I know you told us the reason, could you remind me (justincc) why?)
 
 **datetime** - _mandatory_, ISO-8601.  Although MongoDB may always add initial date time under its _id field, this is probably still useful in case the structure gets updated (if we are not keeping all historical data)
 
