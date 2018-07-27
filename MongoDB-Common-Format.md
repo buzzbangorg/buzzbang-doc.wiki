@@ -75,7 +75,8 @@ This is an example of the proposed fields
 **schema** - _mandatory_, the crawled structure, probably canonicalized (see below)
 
 **url** - _mandatory_, the url from which this data came
-**datetime** - _mandatory_, ISO-8601
+
+**datetime** - _mandatory_, ISO-8601.  Although MongoDB may always add initial date time under its _id field, this is probably still useful in case the structure gets updated (if we are not keeping all historical data)
 
 **schemasSourceType** - _optional_, the original type of structure for the scraped data.  How could this be useful?
 
