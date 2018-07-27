@@ -48,7 +48,7 @@ However, we have yet to make a definitive decision.  We also still need to agree
 
 ## Metadata fields
 
-PROPOSED TO BE ADDED
+PROPOSAL TO BE ADDED
 
 # Canonicalization of crawled markup
 ## JSON-LD
