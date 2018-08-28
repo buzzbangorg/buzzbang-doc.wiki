@@ -42,7 +42,7 @@ There is a companion [bsbang-frontend](https://github.com/justinccdev/bsbang-fro
 * [[Overall Buzzbang Framework Architecture]]
 * [[Buzzbang prototype and NG crawler architecture]]
 * [[Frontend Architecture]]
-* [[MongoDB Common Format]]
+* [[Buzzbang Crawl Data Format]]
 * [[Hardware requirements for large scale Buzzbang]] - evolving hard requirements for a large-scale crawl of Bioschemas data.
 
 # Roadmap
