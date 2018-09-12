@@ -66,10 +66,10 @@ This is an example of the proposed fields
    "url": "http://wp-p1m-41.ebi.ac.uk:8081/biosamples/samples",
    "lastCrawled": "2018-06-07T10:39:12.445037038+01:00",
    "schemaSourceType": "Microdata",
-   "IP-address": "xxx.xxx.xxx.xxx",
+   "ipAddress": "xxx.xxx.xxx.xxx",
    "contentType": "html",
    "sourceLinkType": "sitemap.xml",
-   "crawler-id": "leCrawler"
+   "crawlerId": "leCrawler"
 }
 ```
 **schema** - _mandatory_, the crawled structure, probably canonicalized (see below)
@@ -78,11 +78,11 @@ This is an example of the proposed fields
 
 **lastCrawled** - _mandatory_, ISO-8601.  Although MongoDB may always add initial date time under its _id field, this is probably still useful in case the structure gets updated (if we are not keeping all historical data)
 
-**crawler-id** - _mandatory_, the ID of the crawler that scraped this data
+**crawlerId** - _mandatory_, the ID of the crawler that scraped this data
 
 **schemasSourceType** - _optional_, the original type of structure for the scraped data.  How could this be useful?
 
-**IP-address** - _optional_, the IP address of the host for this data.  How could this be useful?
+**ipAddress** - _optional_, the IP address of the host for this data.  How could this be useful?
 
 **contentType** - _optional_, the mime type of the originating page.  How could this be useful?
 
