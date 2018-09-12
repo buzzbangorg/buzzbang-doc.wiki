@@ -8,7 +8,7 @@ The structure has yet to be decided.  One possibility (currently done by Buzzban
 {
   "@context": "http://schema.org",
   "@type": "Dataset",
-  "datetime": "2018-06-07T10:39:12.445037038+01:00",
+  "lastCrawled": "2018-06-07T10:39:12.445037038+01:00",
   "description": "BioSamples stores and supplies descriptions and metadata about biological samples used in research and development by academia and industry. Samples are either 'reference' samples (e.g. from 1000 Genomes, HipSci, FAANG) or have been used in an assay database such as the European Nucleotide Archive (ENA) or ArrayExpress.",
   "includedInDataCatalog": {
       "@id": "https://www.ebi.ac.uk/biosamples",
@@ -38,7 +38,7 @@ Another approach, proposed by Ricardo, is to put the crawled markup into a schem
        "name": "Sample collection",
        "url": "http://wp-p1m-41.ebi.ac.uk:8081/biosamples/samples",
    },   
-   "datetime": "2018-06-07T10:39:12.445037038+01:00"
+   "lastCrawled": "2018-06-07T10:39:12.445037038+01:00"
 }
 ```
 
@@ -64,7 +64,7 @@ This is an example of the proposed fields
        "page": "https://www.ebi.ac.uk/biosamples/samples/?start=19380"
    },
    "url": "http://wp-p1m-41.ebi.ac.uk:8081/biosamples/samples",
-   "datetime": "2018-06-07T10:39:12.445037038+01:00",
+   "lastCrawled": "2018-06-07T10:39:12.445037038+01:00",
    "schemaSourceType": "Microdata",
    "IP-address": "xxx.xxx.xxx.xxx",
    "contentType": "html",
@@ -76,7 +76,9 @@ This is an example of the proposed fields
 
 **url** - _mandatory_, the url from which this data came (Ankit - in Buzzbang-ng you are removing the URL scheme.  I know you told us the reason, could you remind me (justincc) why?)
 
-**datetime** - _mandatory_, ISO-8601.  Although MongoDB may always add initial date time under its _id field, this is probably still useful in case the structure gets updated (if we are not keeping all historical data)
+**lastCrawled** - _mandatory_, ISO-8601.  Although MongoDB may always add initial date time under its _id field, this is probably still useful in case the structure gets updated (if we are not keeping all historical data)
+
+**crawler-id** - _mandatory_, the ID of the crawler that scraped this data
 
 **schemasSourceType** - _optional_, the original type of structure for the scraped data.  How could this be useful?
 
@@ -85,8 +87,6 @@ This is an example of the proposed fields
 **contentType** - _optional_, the mime type of the originating page.  How could this be useful?
 
 **sourceLinkType** - _optional_, whether this data came from navigating a sitemap.xml or by single site link following.  How could this be useful?
-
-**crawler-id** - _mandatory_, the ID of the crawler that scraped this data
 
 # Canonicalization of crawled markup
 ## JSON-LD
