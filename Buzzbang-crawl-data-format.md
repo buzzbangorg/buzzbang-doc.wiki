@@ -38,7 +38,7 @@ Another approach, proposed by Ricardo, is to put the crawled markup into a schem
        "name": "Sample collection",
        "url": "http://wp-p1m-41.ebi.ac.uk:8081/biosamples/samples",
    },   
-   "lastCrawled": "2018-06-07T10:39:12.445037038+01:00"
+   "last_crawled": "2018-06-07T10:39:12.445037038+01:00"
 }
 ```
 
@@ -64,29 +64,29 @@ This is an example of the proposed fields
        "page": "https://www.ebi.ac.uk/biosamples/samples/?start=19380"
    },
    "url": "http://wp-p1m-41.ebi.ac.uk:8081/biosamples/samples",
-   "lastCrawled": "2018-06-07T10:39:12.445037038+01:00",
-   "schemaSourceType": "Microdata",
-   "ipAddress": "xxx.xxx.xxx.xxx",
-   "contentType": "html",
-   "sourceLinkType": "sitemap.xml",
-   "crawlerId": "leCrawler"
+   "last_crawled": "2018-06-07T10:39:12.445037038+01:00",
+   "schema_source_type": "Microdata",
+   "ip_address": "xxx.xxx.xxx.xxx",
+   "content_type": "html",
+   "source_link_type": "sitemap.xml",
+   "crawler_id": "leCrawler"
 }
 ```
 **schema** - _mandatory_, the crawled structure, probably canonicalized (see below)
 
 **url** - _mandatory_, the url from which this data came (Ankit - in Buzzbang-ng you are removing the URL scheme.  I know you told us the reason, could you remind me (justincc) why?)
 
-**lastCrawled** - _mandatory_, ISO-8601.  Although MongoDB may always add initial date time under its _id field, this is probably still useful in case the structure gets updated (if we are not keeping all historical data)
+**last_crawled** - _mandatory_, ISO-8601.  Although MongoDB may always add initial date time under its _id field, this is probably still useful in case the structure gets updated (if we are not keeping all historical data)
 
-**crawlerId** - _mandatory_, the ID of the crawler that scraped this data
+**crawled_id** - _mandatory_, the ID of the crawler that scraped this data
 
-**schemasSourceType** - _optional_, the original type of structure for the scraped data.  How could this be useful?
+**schema_source_type** - _optional_, the original type of structure for the scraped data.  How could this be useful?
 
-**ipAddress** - _optional_, the IP address of the host for this data.  How could this be useful?
+**ip_address** - _optional_, the IP address of the host for this data.  How could this be useful?
 
-**contentType** - _optional_, the mime type of the originating page.  How could this be useful?
+**content_type** - _optional_, the mime type of the originating page.  How could this be useful?
 
-**sourceLinkType** - _optional_, whether this data came from navigating a sitemap.xml or by single site link following.  How could this be useful?
+**source_link_type** - _optional_, whether this data came from navigating a sitemap.xml or by single site link following.  How could this be useful?
 
 # Canonicalization of crawled markup
 ## JSON-LD
