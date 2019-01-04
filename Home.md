@@ -1,3 +1,5 @@
+**_This project is currently in hibernation. If you're interested in working with any part of it please let me (@justincc) know_**.
+
 ![Buzzbang logo](http://www.buzzbang.science/static/images/logo.png)
 # About 
 Buzzbang is an umbrella organization for 
