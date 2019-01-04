@@ -12,7 +12,7 @@ The rest of this document is mainly about the components currently in the [buzzb
 Buzzbangorg itself currently contains 3 projects:
 1. The original [crawler pipeline](https://github.com/buzzbangorg/bsbang-crawler) with stages that collect Bioschemas data from websites and indexes it into a Solr instance.
 2. A [new Python crawler](https://github.com/buzzbangorg/bsbang-crawler-ng) that uses Scrapy and will store the crawl in a MongoDB instance as well as a Solr instance.
-3. A [search frontend](https://github.com/buzzbangorg/bsbang-frontend) by which a human can search the index created by the crawler pipeline.  Anybody can deploy this and there is a live demo at http://buzzbang.science
+3. A [search frontend](https://github.com/buzzbangorg/bsbang-frontend) by which a human can search the index created by the crawler pipeline.  Anybody will be able to deploy this.
 
 These projects are at an alpha stage but have already been successfully used in some prototype Bioschemas-consuming applications.
 
